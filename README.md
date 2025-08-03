@@ -133,20 +133,4 @@ json
 This project is licensed under the *MIT License*. See the [LICENSE](LICENSE) file for details.
 
 ---
-
-## 👥 Participated in This Project
-
-<h3 align="left">Connect with Us:</h3>
-
-<p align="left">
-  <a href="https://linkedin.com/in/mohamed-khaled-3a9021263" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Mohamed%20Khaled-blue?style=flat&logo=linkedin" alt="LinkedIn - Mohamed Khaled" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/amr-mohamed-9ab096232/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Amr%20Mohamed-blue?style=flat&logo=linkedin" alt="LinkedIn - Amr Mohamed" />
-  </a>
-</p>
-
----
 "# About-Character-Simulator-RAG" 
